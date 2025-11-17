@@ -1,4 +1,4 @@
-# Danske Bank – Intelligent Onboarding & Verification System
+# Bank – Intelligent Onboarding & Verification System
 Cloud + Bedrock Integration (AWS Demonstration Project)
 
 Live version at:
@@ -78,7 +78,7 @@ db-onboard-uploads/onboard/<country>/<date>/<sessionId>/id_front.jpg
 
 🗃️ DynamoDB
 
-Table: DanskeBankCustomers
+Table: BankCustomers
 
 PK = <country>#<nationalId>
 
@@ -95,7 +95,7 @@ Example item:
   "SK": "PROFILE",
   "firstName": "Juan Pablo Rafael",
   "lastName": "Zúñiga Hidalgo",
-  "email": "juanpablo.zunigahidalgo@danskebank.com",
+  "email": "juanpablo.zunigahidalgo@bank.com",
   "status": "REGISTERED",
   "createdAt": "2025-11-10T14:05:00Z"
 }
@@ -113,7 +113,7 @@ Users can converse naturally and initiate the onboarding process.
 
 Fetches and displays all registered customers from the DynamoDB table.
 
-Serves as an internal view for Danske Bank personnel.
+Serves as an internal view for Bank personnel.
 
 ✅ Verify Page
 

@@ -1,7 +1,7 @@
-☁️ AWS Cloud Backend — Danske Bank Onboarding System
+☁️ AWS Cloud Backend — Bank Onboarding System
 Overview
 
-This folder contains the AWS Cloud backend logic for the Danske Bank Intelligent Onboarding System.
+This folder contains the AWS Cloud backend logic for the Bank Intelligent Onboarding System.
 It defines the Lambda functions, data flow, and agent orchestration that operate behind the frontend user interface.
 
 All components are designed for secure, modular integration within AWS and are orchestrated by an Amazon Bedrock Agent that manages the entire conversation flow with the user.
